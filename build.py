@@ -163,7 +163,7 @@ CATS = [
  ("brain","Behavioral Health","Psychiatric care for children, adolescents, and adults.",
   [("Psychiatric Evaluation","/behavioral-health-care-psychiatric-evaluation/"),("Medication Management","/behavioral-health-care-services/#behavioral"),("Psychotherapy","/behavioral-health-care-services/#behavioral"),("ADHD Testing","/behavioral-health-care-services/#behavioral"),("Genetic Testing","/behavioral-health-care-services/#behavioral")],"/behavioral-health-care-services/#behavioral"),
  ("shield","Addiction &amp; Recovery","Compassionate, evidence-based support for recovery.",
-  [("MAT (Medication Assisted Treatment) Program","/behavioral-health-care-services/#recovery"),("Alcohol and Drug: DUI School","/behavioral-health-care-services/#recovery")],"/behavioral-health-care-services/#recovery"),
+  [("MAT (Medication Assisted Treatment) Program","/behavioral-health-care-services/#recovery"),("Outpatient Detox","/behavioral-health-care-services/#recovery"),("Substance Abuse Counseling","/behavioral-health-care-services/#recovery"),("Alcohol and Drug: DUI School","/behavioral-health-care-services/#recovery")],"/behavioral-health-care-services/#recovery"),
  ("steth","Primary &amp; Medical Care","Everyday medical care under the same roof.",
   [("Primary Care Services","/behavioral-health-care-medical-services/"),("Minor Medical Services","/behavioral-health-care-medical-services/"),("DOT Physicals","/behavioral-health-care-medical-services/"),("Sports Physicals","/behavioral-health-care-medical-services/"),("Mobile IV Hydration Service","/behavioral-health-care-medical-services/")],"/behavioral-health-care-medical-services/"),
  ("leaf","Wellness &amp; Specialty","Programs that support your whole-person health.",
@@ -379,6 +379,8 @@ SVC = {
    ("Genetic Testing","Testing that can help personalize your treatment plan.",None)]),
  "recovery":("shield","Addiction &amp; Recovery",[
    ("MAT (Medication Assisted Treatment) Program","Medication combined with counseling and support for substance use disorders.",None),
+   ("Outpatient Detox","Medically supervised withdrawal management in an outpatient setting, so you can begin recovery safely while staying at home.",None),
+   ("Substance Abuse Counseling","Individual and group counseling for alcohol and drug use, focused on relapse prevention, coping skills, and lasting recovery.",None),
    ("Alcohol and Drug: DUI School","Required alcohol and drug education delivered in a respectful, supportive setting.",None)]),
  "medical":("steth","Primary &amp; Medical Care",[
    ("Primary Care Services","Everyday medical care that works hand in hand with your behavioral health care.","/behavioral-health-care-medical-services/"),
